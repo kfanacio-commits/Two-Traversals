@@ -1,0 +1,17 @@
+1. While both `for` loops result in the same output, 
+they take a different approach. Which loop structure
+is easier for you to read and understand in this case?
+
+
+
+2. If you were to add more values to the `scores` 
+array, would you need to adjust either of the `for`
+loops to accommodate this change? Why or why not?
+
+
+
+
+4. You can only use one of the `for` loop types to
+complete step #3. Which one is it and why? Why
+is this different than the two print methods, which
+are able to both `for` loop types?
